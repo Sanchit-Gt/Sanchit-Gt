@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Sanchit Gupta 👋
 
-<!--
-**Sanchit-Gt/Sanchit-Gt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity enthusiast focused on SOC operations, threat detection, SIEM monitoring, and blue team workflows.
 
-Here are some ideas to get you started:
+## Currently Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Building a SOC home lab using Splunk & Sysmon
+* Threat hunting and detection engineering
+* Windows Event Log analysis
+* PowerShell and authentication monitoring
+* TryHackMe blue team labs
+
+## Certifications
+
+* CompTIA Security+
+* AWS Certified Cloud Practitioner
+* Cisco Networking Basics
+
+## Tools & Technologies
+
+* Splunk Enterprise
+* Sysmon
+* Kali Linux
+* Wireshark
+* Nmap
+* Burp Suite
+* Python
+* Windows Event Logs
+
+## Current Goals
+
+* Build practical SOC analyst skills
+* Create detection engineering projects
+* Document investigations and threat hunting workflows
+* Land my first cybersecurity role
